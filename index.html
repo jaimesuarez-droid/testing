@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resoluciones Auditoría - Sold Ease</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome CDN para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        /* Reglas específicas para la exportación a PDF */
+        @media print {
+            body {
+                background-color: #ffffff;
+            }
+            .print-container {
+                box-shadow: none !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                max-width: 100% !important;
+            }
+            table, .avoid-break {
+                page-break-inside: avoid;
+            }
+            h3, h2 {
+                page-break-after: avoid;
+            }
+        }
+
+        .badge-completado { background-color: #d1fae5; color: #065f46; }
+        .badge-pendiente { background-color: #fef3c7; color: #92400e; }
+        .badge-verificado { background-color: #dbeafe; color: #1e40af; }
+    </style>
+</head>
+<body class="py-10">
+
+    <div class="print-container max-w-4xl mx-auto bg-white p-10 md:p-14 shadow-xl rounded-lg border-t-8 border-blue-800">
+        
+        <!-- Encabezado del Reporte -->
+        <header class="border-b border-gray-200 pb-6 mb-8 flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
+            <div>
+                <img src="https://soldease.com/wp-content/themes/SoldEase-Wordpress-Theme/images/Sold%20Ease%20Logo.webp" alt="Sold Ease Logo" class="h-12 md:h-16 mb-4 object-contain">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">Resoluciones Auditoría Web</h1>
+            </div>
+            <div class="text-left md:text-right text-sm text-gray-600">
+                <p class="mb-1"><i class="fa-solid fa-globe text-blue-600 mr-1"></i> <strong>Sitio Web:</strong> <a href="https://soldease.com/" class="text-blue-600 hover:underline">soldease.com</a></p>
+                <p class="mb-1"><i class="fa-regular fa-calendar text-blue-600 mr-1"></i> <strong>Fecha:</strong> 24 de Abril, 2026</p>
+                <p><i class="fa-solid fa-user-tie text-blue-600 mr-1"></i> <strong>Elaborado por:</strong> Jaime Alexander Suarez C.</p>
+            </div>
+        </header>
+
+        <!-- Resumen Ejecutivo -->
+        <section class="mb-10 text-gray-700 leading-relaxed avoid-break bg-gray-50 p-6 rounded-lg border border-gray-100">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4 flex items-center gap-2">
+                <i class="fa-solid fa-clipboard-list text-blue-700"></i> Resumen Ejecutivo
+            </h2>
+            <p class="mb-4">
+                Hemos completado con éxito las correcciones y mejoras indicadas en la auditoría web de Sold Ease. Dado que el sitio utiliza un tema de WordPress diseñado a medida (<em>"SoldEase-Wordpress-Theme"</em>) con varias secciones programadas de forma estricta (hardcoded) directamente en las plantillas, decidimos realizar los ajustes estructurales de forma directa y segura a través del Administrador de Archivos de cPanel.
+            </p>
+            <p class="mb-4">
+                Allí, editamos cuidadosamente los archivos PHP correspondientes: <code class="bg-white text-red-600 border border-gray-200 px-1.5 py-0.5 rounded text-sm font-mono">front-page.php</code>, <code class="bg-white text-red-600 border border-gray-200 px-1.5 py-0.5 rounded text-sm font-mono">template-about-us.php</code> y <code class="bg-white text-red-600 border border-gray-200 px-1.5 py-0.5 rounded text-sm font-mono">custom-shortcodes.php</code>. Además, abordamos de manera proactiva vulnerabilidades críticas de seguridad y bloqueos en el seguimiento de marketing.
+            </p>
+            <p>
+                A continuación, se presenta un desglose detallado de las tareas resueltas organizadas por sección, junto con una tabla comparativa para cada una:
+            </p>
+        </section>
+
+        <!-- Sección 1 -->
+        <section class="mb-8 avoid-break">
+            <h3 class="text-xl font-bold text-gray-800 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-house text-blue-600 w-6"></i> 1. Página de Inicio (Home Page)
+            </h3>
+            <p class="text-sm text-gray-600 mb-4 ml-8">Se realizaron correcciones de puntuación y espaciado, y se mejoró la jerarquía visual de los botones.</p>
+            <div class="overflow-x-auto rounded-lg border border-gray-200 ml-8">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead class="bg-gray-50 text-gray-700">
+                        <tr>
+                            <th class="p-3 border-b font-semibold w-1/4">Elemento Evaluado</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Antes (Problema)</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Después (Solución)</th>
+                            <th class="p-3 border-b font-semibold text-center w-32">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-heading text-gray-400 mr-2"></i>Titular Principal</td>
+                            <td class="p-3 border-b">Sell Your House Fast in Hampton Roads, VA</td>
+                            <td class="p-3 border-b text-green-700">Sell Your House Fast in Hampton Roads, VA.</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-align-left text-gray-400 mr-2"></i>Espaciado</td>
+                            <td class="p-3 border-b">Please note:Our company</td>
+                            <td class="p-3 border-b text-green-700">Please note: Our company</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-computer-mouse text-gray-400 mr-2"></i>Botones (CTA)</td>
+                            <td class="p-3 border-b">Texto normal, sin resaltar</td>
+                            <td class="p-3 border-b text-green-700">Texto en negrita para mayor impacto visual</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-font text-gray-400 mr-2"></i>Tipografía Marca</td>
+                            <td class="p-3 border-b">Reasons Why Choose SoldEase</td>
+                            <td class="p-3 border-b text-green-700">Reasons Why Choose Sold Ease</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sección 2 -->
+        <section class="mb-8 avoid-break">
+            <h3 class="text-xl font-bold text-gray-800 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-users text-blue-600 w-6"></i> 2. Página Nosotros (About Us)
+            </h3>
+            <p class="text-sm text-gray-600 mb-4 ml-8">Se mejoró la visibilidad de los llamados a la acción. Actualmente está pendiente el reemplazo de una imagen.</p>
+            <div class="overflow-x-auto rounded-lg border border-gray-200 ml-8">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead class="bg-gray-50 text-gray-700">
+                        <tr>
+                            <th class="p-3 border-b font-semibold w-1/4">Elemento Evaluado</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Antes (Problema)</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Después (Solución)</th>
+                            <th class="p-3 border-b font-semibold text-center w-32">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-bullseye text-gray-400 mr-2"></i>Botones (CTA)</td>
+                            <td class="p-3 border-b">Texto normal en los 5 botones</td>
+                            <td class="p-3 border-b text-green-700">Texto en negrita en todos los botones</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-regular fa-image text-gray-400 mr-2"></i>Imagen Borrosa</td>
+                            <td class="p-3 border-b">Imagen de baja calidad (.webp)</td>
+                            <td class="p-3 border-b">A la espera de un archivo en alta resolución por parte del equipo de diseño.</td>
+                            <td class="p-3 border-b text-center"><span class="badge-pendiente px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-regular fa-clock mr-1"></i> Pendiente</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sección 3 -->
+        <section class="mb-8 avoid-break">
+            <h3 class="text-xl font-bold text-gray-800 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-hand-holding-dollar text-blue-600 w-6"></i> 3. Página Compramos Casas
+            </h3>
+            <p class="text-sm text-gray-600 mb-4 ml-8">Se corrigieron errores tipográficos y se mejoró la gramática de la propuesta de valor.</p>
+            <div class="overflow-x-auto rounded-lg border border-gray-200 ml-8">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead class="bg-gray-50 text-gray-700">
+                        <tr>
+                            <th class="p-3 border-b font-semibold w-1/4">Elemento Evaluado</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Antes (Problema)</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Después (Solución)</th>
+                            <th class="p-3 border-b font-semibold text-center w-32">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-heading text-gray-400 mr-2"></i>Titular Principal</td>
+                            <td class="p-3 border-b">...Fast With SoldEase</td>
+                            <td class="p-3 border-b text-green-700">...Fast With Sold Ease</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-text-height text-gray-400 mr-2"></i>Subtítulos</td>
+                            <td class="p-3 border-b">Connect with SoldEase</td>
+                            <td class="p-3 border-b text-green-700">Connect with Sold Ease</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-spell-check text-gray-400 mr-2"></i>Gramática</td>
+                            <td class="p-3 border-b">...make a hassle free offer</td>
+                            <td class="p-3 border-b text-green-700">...make a hassle-free offer.</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sección 4 -->
+        <section class="mb-8 avoid-break mt-8 md:mt-0">
+            <h3 class="text-xl font-bold text-gray-800 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-map-location-dot text-blue-600 w-6"></i> 4. Páginas de Comunidades
+            </h3>
+            <p class="text-sm text-gray-600 mb-4 ml-8">Se utilizaron plantillas maestras para corregir múltiples ciudades a la vez.</p>
+            <div class="overflow-x-auto rounded-lg border border-gray-200 ml-8">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead class="bg-gray-50 text-gray-700">
+                        <tr>
+                            <th class="p-3 border-b font-semibold w-1/4">Elemento Evaluado</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Antes (Problema)</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Después (Solución)</th>
+                            <th class="p-3 border-b font-semibold text-center w-32">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-spell-check text-gray-400 mr-2"></i>Puntuación / Gram.</td>
+                            <td class="p-3 border-b">Errores en Portsmouth, Chesapeake y Suffolk</td>
+                            <td class="p-3 border-b text-green-700">Corregido globalmente desde la plantilla maestra.</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-font text-gray-400 mr-2"></i>Tipografía Marca</td>
+                            <td class="p-3 border-b">Múltiples errores de "SoldEase" y "Soldease"</td>
+                            <td class="p-3 border-b text-green-700">Estandarizado a "Sold Ease" en todas las comunidades.</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-city text-gray-400 mr-2"></i>V. Beach & Hampton</td>
+                            <td class="p-3 border-b">N/A</td>
+                            <td class="p-3 border-b">Verificado y sin errores (10/10).</td>
+                            <td class="p-3 border-b text-center"><span class="badge-verificado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check-double mr-1"></i> Verificado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sección 5 -->
+        <section class="mb-8 avoid-break">
+            <h3 class="text-xl font-bold text-gray-800 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-blog text-blue-600 w-6"></i> 5. Página del Blog
+            </h3>
+            <p class="text-sm text-gray-600 mb-4 ml-8">Ajustes estratégicos para el manejo del contenido a largo plazo.</p>
+            <div class="overflow-x-auto rounded-lg border border-gray-200 ml-8">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead class="bg-gray-50 text-gray-700">
+                        <tr>
+                            <th class="p-3 border-b font-semibold w-1/4">Elemento Evaluado</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Antes (Problema)</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Después (Solución)</th>
+                            <th class="p-3 border-b font-semibold text-center w-32">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-regular fa-calendar-days text-gray-400 mr-2"></i>Fechas Artículos</td>
+                            <td class="p-3 border-b">Fechas visibles a mediados de 2025.</td>
+                            <td class="p-3 border-b text-green-700">Se eliminaron las funciones de fecha en PHP para hacer el contenido "evergreen".</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sección 6 -->
+        <section class="mb-8 avoid-break">
+            <h3 class="text-xl font-bold text-gray-800 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-circle-question text-blue-600 w-6"></i> 6. Preguntas Frecuentes
+            </h3>
+            <p class="text-sm text-gray-600 mb-4 ml-8">Se realizó la revisión de auditoría solicitada sin incidencias.</p>
+            <div class="overflow-x-auto rounded-lg border border-gray-200 ml-8">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead class="bg-gray-50 text-gray-700">
+                        <tr>
+                            <th class="p-3 border-b font-semibold w-1/4">Elemento Evaluado</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Antes (Problema)</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Después (Solución)</th>
+                            <th class="p-3 border-b font-semibold text-center w-32">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-magnifying-glass text-gray-400 mr-2"></i>Revisión General</td>
+                            <td class="p-3 border-b">N/A</td>
+                            <td class="p-3 border-b text-blue-700">Verificado y sin errores (10/10). No se requieren cambios.</td>
+                            <td class="p-3 border-b text-center"><span class="badge-verificado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check-double mr-1"></i> Verificado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sección 7 -->
+        <section class="mb-8 avoid-break">
+            <h3 class="text-xl font-bold text-gray-800 mb-2 flex items-center gap-2">
+                <i class="fa-solid fa-envelope-open-text text-blue-600 w-6"></i> 7. Página de Contacto
+            </h3>
+            <p class="text-sm text-gray-600 mb-4 ml-8">Se resolvieron problemas estructurales y visuales ("bugs") directamente en el código de la plantilla.</p>
+            <div class="overflow-x-auto rounded-lg border border-gray-200 ml-8">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead class="bg-gray-50 text-gray-700">
+                        <tr>
+                            <th class="p-3 border-b font-semibold w-1/4">Elemento Evaluado</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Antes (Problema)</th>
+                            <th class="p-3 border-b font-semibold w-1/3">Después (Solución)</th>
+                            <th class="p-3 border-b font-semibold text-center w-32">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-gray-700">
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-bug text-gray-400 mr-2"></i>Bug Formulario</td>
+                            <td class="p-3 border-b">El formulario se superponía con los iconos</td>
+                            <td class="p-3 border-b text-green-700">Se eliminó la clase CSS conflictiva; el diseño ahora tiene el espaciado correcto.</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-code text-gray-400 mr-2"></i>Estructura HTML</td>
+                            <td class="p-3 border-b">Etiqueta &lt;a&gt; abierta en "Visit Our Office"</td>
+                            <td class="p-3 border-b text-green-700">Etiqueta cerrada, restaurando la estructura de la sección.</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-image text-gray-400 mr-2"></i>Texto Alternativo</td>
+                            <td class="p-3 border-b">Visist SoldEase</td>
+                            <td class="p-3 border-b text-green-700">Visit Sold Ease</td>
+                            <td class="p-3 border-b text-center"><span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-solid fa-check mr-1"></i> Completado</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="p-3 border-b font-medium"><i class="fa-solid fa-map text-gray-400 mr-2"></i>Mapa de Fondo</td>
+                            <td class="p-3 border-b">Imagen SVG de baja calidad</td>
+                            <td class="p-3 border-b">A la espera de un nuevo archivo de alta calidad.</td>
+                            <td class="p-3 border-b text-center"><span class="badge-pendiente px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap"><i class="fa-regular fa-clock mr-1"></i> Pendiente</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sección 8 y 9 destacadas -->
+        <section class="mt-8 avoid-break border-t border-gray-200 pt-8">
+            <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-2">
+                <i class="fa-solid fa-bolt text-yellow-500"></i> Integraciones y Seguridad (Soporte Especializado)
+            </h2>
+            
+            <div class="bg-blue-50 border-l-4 border-blue-500 p-6 mb-6 rounded-r-lg">
+                <h3 class="text-lg font-bold text-blue-900 mb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-shield-halved"></i> 8. Seguridad de Formularios y Prevención de Spam
+                </h3>
+                <p class="text-sm text-gray-700 mb-3">Se implementaron medidas de seguridad críticas para proteger la bandeja de entrada del equipo de ventas y la integridad de los datos.</p>
+                <div class="text-sm bg-white p-4 rounded border border-blue-100 shadow-sm">
+                    <p class="mb-2"><span class="font-semibold text-red-600"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Problema Inicial:</span> Ausencia de protección CAPTCHA en los formularios del sitio, permitiendo spam de bots.</p>
+                    <p class="flex items-start gap-2">
+                        <span class="font-semibold text-green-600 whitespace-nowrap"><i class="fa-solid fa-wrench mr-1"></i> Solución Aplicada:</span> 
+                        <span>Google reCAPTCHA configurado y activado con éxito para filtrar el spam y mejorar la calidad de los leads.</span>
+                        <span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap self-center ml-auto"><i class="fa-solid fa-check mr-1"></i> Completado</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-indigo-50 border-l-4 border-indigo-500 p-6 rounded-r-lg">
+                <h3 class="text-lg font-bold text-indigo-900 mb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-chart-line"></i> 9. Analítica y Seguimiento de Marketing (Soporte PPC)
+                </h3>
+                <p class="text-sm text-gray-700 mb-3">Se brindó soporte técnico avanzado para resolver bloqueos de seguimiento para el equipo de Marketing.</p>
+                <div class="text-sm bg-white p-4 rounded border border-indigo-100 shadow-sm">
+                    <p class="mb-2"><span class="font-semibold text-red-600"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Problema Inicial:</span> Google Ads mostraba un error de "Needs Attention". Falta de seguimiento unificado de GA4.</p>
+                    <p class="flex items-start gap-2">
+                        <span class="font-semibold text-green-600 whitespace-nowrap"><i class="fa-solid fa-wrench mr-1"></i> Solución Aplicada:</span> 
+                        <span>Se creó un puente de datos dinámico en WPForms para enviar de forma segura el Email y Teléfono del usuario a la página de agradecimiento. Las etiquetas de GA4 y Google Ads fueron unificadas y se disparan correctamente.</span>
+                        <span class="badge-completado px-2 py-1 rounded text-xs font-bold uppercase whitespace-nowrap self-center ml-auto"><i class="fa-solid fa-check mr-1"></i> Completado</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pie de página -->
+        <footer class="mt-12 pt-6 border-t border-gray-200 text-center text-sm text-gray-500 flex flex-col items-center justify-center gap-2">
+            <img src="https://soldease.com/wp-content/themes/SoldEase-Wordpress-Theme/images/Sold%20Ease%20Logo.webp" alt="Sold Ease Logo" class="h-6 opacity-50 grayscale">
+            <p>Reporte Técnico Oficial &copy; 2026 - Sold Ease</p>
+            <p>Desarrollo y Mantenimiento Web</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
